@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/MissAnisha/Leetcode_Practice/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MissAnisha/Leetcode_Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/MissAnisha/Leetcode_Practice/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/MissAnisha/Leetcode_Practice/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/MissAnisha/Leetcode_Practice/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/MissAnisha/Leetcode_Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/MissAnisha/Leetcode_Practice/tree/master/0189-rotate-array) |
@@ -271,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/MissAnisha/Leetcode_Practice/tree/master/0035-search-insert-position) |
 | [1201-ugly-number-iii](https://github.com/MissAnisha/Leetcode_Practice/tree/master/1201-ugly-number-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/MissAnisha/Leetcode_Practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MissAnisha/Leetcode_Practice/tree/master/2089-find-target-indices-after-sorting-array) |
